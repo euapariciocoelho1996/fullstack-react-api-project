@@ -1,8 +1,18 @@
+.html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
 .container {
   display: flex;
+  height: 100%;
   flex-direction: column;
   align-items: center;
   padding-top: 100px;
+  background-color: black;
 }
 
 form {
@@ -12,19 +22,66 @@ form {
   width: 400px;
   padding: 30px;
   border-radius: 30px;
-  background-color: bisque;
+  background-color: rgba(111, 108, 104, 0.244);
+}
 
-  & button {
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    background-color: #007bff;
-    color: white;
-    font-size: 16px;
-    cursor: pointer;
+h1 {
+  color: white;
+  font-size: 36px;
+}
 
-    &:hover {
-      background-color: #0056b3;
-    }
-  }
+p {
+  color: white;
+  font-size: 18px;
+}
+
+span {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* input separado */
+form input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  font-size: 16px;
+}
+
+/* button separado */
+form button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(111, 108, 104, 0.244);
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  width: 400px;
+}
+
+.excluir {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: tomato;
+}
+
+.excluir:hover {
+  color: red;
 }

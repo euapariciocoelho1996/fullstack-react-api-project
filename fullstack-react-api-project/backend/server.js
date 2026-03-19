@@ -1,10 +1,11 @@
 import express from "express";
-
+import cors from "cors";
 import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
 
 const app = express();
+app.use(cors()); // no cors sem nada, pode ficar liberado, porém deve ter cuidado
 
 app.use(express.json()); // Middleware para parsear JSON
 
